@@ -1,4 +1,5 @@
 Hey Peter, here is the schema for slides:
+```
 slideSchema: {
     name: 'Breathing 30sec',
     queue: [
@@ -26,3 +27,4 @@ slideSchema: {
         }
     ]
 }
+```
