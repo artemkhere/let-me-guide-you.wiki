@@ -2,7 +2,7 @@ Hey Peter, here is the schema for slides:
 ```
 movie: {
     scene: {
-        name: 'Breathing 30sec',
+        sceneName: 'Breathing 30sec',
         actors: [
             {
                 actorName: 'breathing',
@@ -20,7 +20,7 @@ movie: {
     },
 
     scene: {
-        name: 'Get Water',
+        sceneName: 'Get Water',
         actors: [
             {
                 actorName: 'get_water',
