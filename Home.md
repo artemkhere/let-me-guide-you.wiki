@@ -1,29 +1,29 @@
 Hey Peter, here is the schema for slides:
 ```
 movie: {
-    slideSchema: {
+    scene: {
         name: 'Breathing 30sec',
-        queue: [
+        actors: [
             {
-                slide: 'breathing',
+                actorName: 'breathing',
                 onEnd: 'next'
             },
             {
-                slide: 'breathing',
+                actorName: 'breathing',
                 onEnd: 'next'
             },
             {
-                slide: 'breathing',
+                actorName: 'breathing',
                 onEnd: 'stop'
             }
         ]
-    }
+    },
 
-    slideSchema: {
+    scene: {
         name: 'Get Water',
-        queue: [
+        actors: [
             {
-                slide: 'get_water',
+                actorName: 'get_water',
                 onEnd: 'stop'
             }
         ]
