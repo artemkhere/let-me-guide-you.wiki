@@ -19,3 +19,5 @@ Each second will cause the phone to vibrate
 Am I really living and experiencing my life or am I just waiting to reach the end?
 ### Am I stuck in the fixed mindset? Where can I use a growth mindset to develop new skills?
 ### Can I become a better person today than I was yesterday?
+### Walk around and think of this.
+Think of one of the questions. We'll buzz them after 60 seconds.
