@@ -1,30 +1,34 @@
 Hey Peter, here is the schema for slides:
 ```
-movie: {
-    scene: {
-        sceneName: 'Breathing 30sec',
-        actors: [
-            {
-                actorName: 'breathing',
-                onEnd: 'next'
+{ // A Session
+    { // Guides
+        guide: 'Breathing',
+        instructions: [
+            { // Descriptor
+                type: '<name>'
+                steps: [4, 2, 4, 0]
             },
             {
-                actorName: 'breathing',
-                onEnd: 'next'
+                type: '<name>'
+                steps: [4, 2, 4, 0]
             },
             {
-                actorName: 'breathing',
-                onEnd: 'stop'
-            }
+                type: '<name>'
+                steps: [4, 2, 4, 0]
+            },
         ]
     },
 
-    scene: {
-        sceneName: 'Get Water',
-        actors: [
+    { // Guides
+        guide: 'PowerPose',
+        instructions: [
+            { // Descriptor
+                type: 'SuperHuman',
+                duration: 15
+            },
             {
-                actorName: 'get_water',
-                onEnd: 'stop'
+                type: 'Star',
+                duration: 20
             }
         ]
     }
