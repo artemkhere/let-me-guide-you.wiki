@@ -1,36 +1,49 @@
-Hey Peter, here is the schema for slides:
-```
-[ // A Session
-    { // Guides
-        guideName: 'Breathing',
-        instructions: [
-            { // Descriptor
-                type: 'Normal'
-                stepDuration: [4, 2, 4, 0]
-            },
-            {
-                type: 'Normal'
-                stepDuration: [4, 2, 4, 0]
-            },
-            {
-                type: 'Normal'
-                stepDuration: [4, 2, 4, 0]
-            },
-        ]
-    },
+Schema for the Sessions, Guides and Instructions.
+```json
+            [ // A Session
+                { // A Guide
+                    guideName: 'RepeatWords',
+                    instructions: [
+                        { // An Instruction
+                            duration: [2.5],
+                            instructionsText: 'this is NOTHING to me!'
+                        },
+                        { // An Instruction
+                            duration: [2.5],
+                            instructionsText: 'this is NOTHING to me!'
+                        },
+                        { // An Instruction
+                            duration: [2.5],
+                            instructionsText: 'this is NOTHING to me!'
+                        },
+                    ]
+                },
 
-    { // Guides
-        guideName: 'PowerPose',
-        instructions: [
-            { // Descriptor
-                type: 'SuperHuman',
-                stepDuration: 15
-            },
-            {
-                type: 'Star',
-                stepDuration: 20
-            }
-        ]
-    }
-]
+                { // A Guide
+                    guideName: 'Breathing',
+                    instructions: [
+                        { // An Instruction
+                            duration: [4, 2, 4, 0],
+                        },
+                        {
+                            duration: [4, 2, 4, 0],
+                        },
+                        {
+                            duration: [4, 2, 4, 0],
+                        },
+                    ]
+                },
+
+                { // Guide
+                    guideName: 'PowerPose',
+                    instructions: [
+                        { // An Instruction
+                            duration: [15],
+                        },
+                        {
+                            duration: [20],
+                        }
+                    ]
+                }
+            ];
 ```
